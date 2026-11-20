@@ -19,7 +19,7 @@
 
 - 🤝 I’m looking for help with *Flutter Projects.*
 
-- 👨‍💻 All of my projects are available at [https://sujal-portfolio-site.netlify.app/](https://sujal-portfolio-site.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://sujal-portfolio-site.netlify.app/](https://sujal-dingankar-portfolio.vercel.app/)
 
 - 💬 Ask me about *Flutter, Mernstack.*
 
