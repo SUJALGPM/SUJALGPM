@@ -107,8 +107,6 @@ A secure temporary file-sharing application designed around short-lived file acc
 
 **Tech Stack:** Next.js · Supabase · PostgreSQL · Backblaze B2
 
-🔗 [Live Application](https://vanish-omega.vercel.app/)
-
 ---
 
 ### 📰 Newsora – AI-Powered News-to-Video Platform
