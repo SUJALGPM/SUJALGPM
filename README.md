@@ -150,12 +150,6 @@ A secure temporary file-sharing platform designed around short-lived file access
 
 **Tech Stack:** `Next.js` `Supabase` `PostgreSQL` `Backblaze B2`
 
-<p>
-  <a href="https://vanish-omega.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore%20Vanish-Live%20Application-06b6d4?style=for-the-badge&logo=vercel" alt="Explore Vanish" />
-  </a>
-</p>
-
 ---
 
 ### 📰 Newsora — AI-Powered News-to-Video Platform
